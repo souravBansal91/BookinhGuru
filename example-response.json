@@ -1,0 +1,40 @@
+{
+  "success": true,
+  "count": 3,
+  "data": [
+    {
+      "city": "Warsaw",
+      "country": "Poland",
+      "pollution": {
+        "pollution": 58.2,
+        "aqi": 58
+      },
+      "description": "Warsaw is the capital and largest city of Poland. Standing on the Vistula River in east-central Poland, Warsaw has been a major settlement for over 1,400 years.",
+      "enrichedAt": "2024-01-15T10:30:00.000Z",
+      "countryName": "Poland"
+    },
+    {
+      "city": "Berlin",
+      "country": "Germany",
+      "pollution": {
+        "pollution": 54.7,
+        "aqi": 55
+      },
+      "description": "Berlin is the capital and largest city of Germany by both area and population. Its 3.7 million inhabitants make it the European Union's most populous city.",
+      "enrichedAt": "2024-01-15T10:30:00.000Z",
+      "countryName": "Germany"
+    },
+    {
+      "city": "Madrid",
+      "country": "Spain",
+      "pollution": {
+        "pollution": 52.3,
+        "aqi": 52
+      },
+      "description": "Madrid is the capital and most populous city of Spain. The city has almost 3.4 million inhabitants and a metropolitan area population of approximately 6.7 million.",
+      "enrichedAt": "2024-01-15T10:30:00.000Z",
+      "countryName": "Spain"
+    }
+  ],
+  "timestamp": "2024-01-15T10:30:00.000Z"
+}
